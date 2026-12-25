@@ -1,98 +1,198 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Naveen Panthangi - Portfolio</title>
-
-  <!-- Theme Initialization BEFORE CSS Loads -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Naveen Panthangi, .NET software developer at eMudhra. Explore my work on digital signing, PDF processing and mobile applications.">
+  <title>Naveen Panthangi — .NET Software Developer</title>
   <script>
-    (() => {
-      const savedTheme = localStorage.getItem('theme') || 'light';
-      document.documentElement.classList.remove('light', 'dark'); // remove from html
-      document.addEventListener('DOMContentLoaded', () => {
-        document.body.classList.add(savedTheme);
-      });
-    })();
+    try {
+      if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark'
+    } catch {}
   </script>
-
-  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-<body>
-  <button id="theme-toggle">Toggle Theme</button>
-
-  <header>
-    <h1>Naveen Panthangi</h1>
-    <p>App Developer | Web Developer | .NET Developer</p>
-  </header>
-
-  <section id="about">
-    <h2>About Me</h2>
-    <img src="assets/profile.jpg" alt="My Photo" />
-    <p>Hello! I'm a Developer passionate about building responsive and modern websites, android applications, and web applications. I enjoy solving problems and working with the latest technologies.</p>
-  </section>
-
-  <section id="projects">
-    <h2>Projects</h2>
-    <div class="project">
-      <div>
-        <h3>Facial Recognition System for Criminal Identification</h3>
-        <p>Developed a face recognition system using Face Recognition library and OpenCV to identify individuals from images. Integrated a Tkinter-based GUI for easy image selection and display. Built a face encoding repository and implemented accurate face matching with clear visual labeling.</p>
-        <a href="https://github.com/Naveen2906/Face-Recognition-System-for-Criminal-Identification" target="_blank">View Project</a>
+<body id="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="masthead">
+    <header class="wrap">
+      <a href="#home" class="brand" aria-label="Naveen Panthangi home">NP<span>.</span></a>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="actions">
+        <button id="theme-toggle" aria-label="Dark mode" aria-pressed="false">
+          <span class="moon" aria-hidden="true"></span>
+        </button>
+        <a class="pill" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+        <button id="menu" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation"><span></span></button>
       </div>
-    </div>
-    <div class="project">
-      <div>
-        <h3>Community Chat Application for University Students</h3>
-        <p>A real-time chat application for SCSVMV University with private chats, group chats, and public forums. Built with Firebase for secure authentication and messaging. Supports media sharing, reactions, and threaded replies to enhance communication and engagement within the campus community.</p>
-        <a href="#" target="_blank">View Project</a>
-      </div>
-    </div>
-    <div class="project">
-        <div>
-          <h3>Kamakoti - A Manuscript Image Acquisition and Task Management Application</h3>
-          <p>Building a Flutter-based task management app for the university library to assign and track image acquisition tasks. Enables scrappers to capture and upload palm leaf images via their phones, with real-time updates and admin monitoring to streamline the digitization process.</p>
-          <a href="#" target="_blank">View Project</a>
+    </header>
+  </div>
+  <main id="main">
+    <div class="masthead">
+      <section class="hero wrap" aria-labelledby="name">
+        <div class="intro">
+          <p class="label"><span class="star"></span>.NET Software Developer</p>
+          <h1 id="name">Naveen<br><em>Panthangi</em><span>.</span></h1>
+          <p class="summary">I build digital signing features for emSigner at eMudhra using C# and ASP.NET MVC. I work on signer verification, PDF processing, and document validation.</p>
+          <div class="actions">
+            <a class="pill" href="#projects">View my work <span aria-hidden="true">↓</span></a>
+            <a class="resume" href="assets/resume.pdf" download="Naveen-Panthangi-Resume.pdf">Download résumé <span aria-hidden="true">⤓</span></a>
+          </div>
         </div>
+        <div class="art">
+          <img src="assets/profile.jpg" alt="Naveen Panthangi" width="1200" height="1600">
+          <span class="star" aria-hidden="true"></span>
+        </div>
+      </section>
     </div>
-  </section>
-
-  <section id="skills">
-    <h2>Skills</h2>
-    <ul>
-      <li>C# - .NET</li>
-      <li>HTML5</li>
-      <li>CSS3</li>
-      <li>JavaScript</li>
-      <li>Dart - Flutter</li>
-      <li>Python</li>
-    </ul>
-  </section>
-
-  <section id="contact">
-    <h2>Contact</h2>
-    <p>Email: saivinaypanthangi@gmail.com</p>
-    <p>LinkedIn: <a href="#">naveen-panthangi-733437277</a></p>
-    <p>GitHub: <a href="#">@Naveen2906</a></p>
-    <a href="assets/resume.pdf" target="_blank">Download Resume</a>
-  </section>
-
-  <footer>
-    <p>&copy; 2025 Naveen Panthangi. All rights reserved.</p>
+    <div class="stack">
+      <ul class="wrap" aria-label="Core technologies">
+        <li><i class="code">C#</i>C#</li>
+        <li><i class="dotnet">.NET</i>.NET</li>
+        <li><i class="code">&lt;/&gt;</i>ASP.NET</li>
+        <li><i class="database"></i>MySQL</li>
+        <li><i class="js">JS</i>JavaScript</li>
+        <li><i class="flutter"></i>Flutter</li>
+      </ul>
+    </div>
+    <section id="projects" class="wrap section">
+      <div class="heading">
+        <h2>Selected <em>projects</em><span>.</span></h2>
+        <a class="text-link" href="https://github.com/Naveen2906/">GitHub profile ↗</a>
+      </div>
+      <div class="projects">
+        <article>
+          <div class="preview library" aria-hidden="true">
+            <div class="phone">
+              <strong>Kamakoti</strong>
+              <small>My tasks</small>
+              <div class="task"><b>Manuscript 024</b><small>Image acquisition</small><div class="progress"></div><small>12 of 20 leaves</small></div>
+              <div class="task"><b>Manuscript 025</b><small>Assigned today</small></div>
+            </div>
+          </div>
+          <h3><button data-project="kamakoti">Kamakoti <span>↗</span></button></h3>
+          <p>Flutter · Library digitization</p>
+        </article>
+        <article>
+          <div class="preview chat" aria-hidden="true">
+            <div class="phone">
+              <strong>Campus chat</strong>
+              <small>Computer Science</small>
+              <div class="bubble">Anyone joining the workshop?</div>
+              <div class="bubble reply">Count me in!</div>
+              <div class="bubble">See you at the lab 👋</div>
+            </div>
+          </div>
+          <h3><button data-project="community">Community Chat <span>↗</span></button></h3>
+          <p>Flutter · Dart · Firebase</p>
+        </article>
+        <article>
+          <div class="preview vision" aria-hidden="true">
+            <div class="window">
+              <div class="toolbar">Face recognition</div>
+              <div class="scan"><span>Face detected</span></div>
+              <div class="panel"><b>Image analysis</b><small>1 face detected</small><b>Open image</b></div>
+            </div>
+          </div>
+          <h3><button data-project="recognition">Face Recognition <span>↗</span></button></h3>
+          <p>Python · OpenCV · Tkinter</p>
+        </article>
+      </div>
+      <dialog aria-labelledby="project-title">
+        <button class="close" aria-label="Close project details">×</button>
+        <h2 id="project-title" tabindex="-1"></h2>
+        <div id="details"></div>
+        <button class="next-project">Next project <span aria-hidden="true">→</span></button>
+      </dialog>
+      <template id="kamakoti">
+        <p class="label">Flutter · Android Studio</p>
+        <p>During my internship with SCSVMV University’s Manuscript Department, I worked on an app to help the library digitize palm-leaf manuscripts.</p>
+        <p>Administrators assign image acquisition tasks and track deadlines. Staff use their phone cameras to capture and upload each leaf. Real-time status updates and notifications keep both sides informed.</p>
+      </template>
+      <template id="community">
+        <p class="label">Flutter · Dart · Firebase</p>
+        <p>I built a chat application for SCSVMV University students to talk privately, coordinate in groups, and discuss campus topics in public forums.</p>
+        <p>Firebase Authentication handles sign-in. Students can share media, react to messages, and reply in threads to keep conversations organized.</p>
+      </template>
+      <template id="recognition">
+        <p class="label">Python · OpenCV · Tkinter</p>
+        <p>I built a desktop prototype for criminal identification from images. The Tkinter interface lets users select an image and see detected faces outlined and labeled.</p>
+        <p>The system stores known face encodings and compares them with encodings from the selected image using the Face Recognition library and OpenCV.</p>
+        <a class="pill" href="https://github.com/Naveen2906/Face-Recognition-System-for-Criminal-Identification">View repository ↗</a>
+      </template>
+    </section>
+    <section id="about" class="wrap section">
+      <div>
+        <h2>About <em>me</em><span>.</span></h2>
+        <p>I’m a software developer based in Bengaluru. I build web applications with C# and .NET at eMudhra, where I work on emSigner, a platform that helps businesses sign and manage documents online.</p>
+        <p>I enjoy figuring out why something isn’t working and finding a simple way to fix it. Outside of web development, I’ve built mobile apps for university students and library staff using Flutter.</p>
+      </div>
+      <div class="timeline">
+        <p class="label">Experience &amp; education</p>
+        <details name="experience">
+          <summary>Junior Software Developer
+            <span>eMudhra Limited · Jun 2025 – Present</span>
+          </summary>
+          <p>I develop and debug emSigner’s web and API features using C#, ASP.NET and JavaScript. My work spans digital signing, document processing and MySQL data access. I also help clients migrate to REST APIs and manage releases through production and support handover.</p>
+        </details>
+        <details name="experience">
+          <summary>Software Development Intern
+            <span>eMudhra Limited · Sep 2024 – Jun 2025</span>
+          </summary>
+          <p>I fixed JavaScript issues in emSigner while learning C# and .NET.</p>
+        </details>
+        <details name="experience">
+          <summary>B.E. in Computer Science and Engineering
+            <span>SCSVMV, Kanchipuram · 2021 – 2025</span>
+          </summary>
+          <p>During my university internship, I worked with the Manuscript Department on Kamakoti, a Flutter app for digitizing palm-leaf manuscripts.</p>
+        </details>
+      </div>
+    </section>
+    <div class="skills-panel">
+      <section id="skills" class="wrap section">
+        <h2>Technical <em>skills</em><span>.</span><span class="outline" aria-hidden="true">SKILLS</span></h2>
+        <div>
+          <dl>
+            <dt>Development</dt><dd>C#, .NET Framework, ASP.NET MVC, ASP.NET Web API, JavaScript, jQuery, HTML5, CSS3</dd>
+            <dt>Data access</dt><dd>MySQL, SQL, stored procedures, Entity Framework, LINQ</dd>
+            <dt>APIs &amp; PDFs</dt><dd>REST, SOAP, JSON, JWT, Postman, Swagger, iTextSharp</dd>
+            <dt>Tools &amp; testing</dt><dd>Visual Studio, Git, functional and regression testing</dd>
+            <dt>Mobile &amp; desktop</dt><dd>Flutter, Dart, Firebase, Python, OpenCV, NumPy, Tkinter</dd>
+          </dl>
+          <details>
+            <summary>Certifications</summary>
+            <a href="https://www.freecodecamp.org/certification/fcc8c20e003-79e5-40e7-ba06-83a457f9cb21/foundational-c-sharp-with-microsoft">Foundational C# with Microsoft · freeCodeCamp ↗</a>
+            <a href="https://www.sololearn.com/certificates/CC-OH2ISVQT">SQL Intermediate · Sololearn ↗</a>
+            <a href="https://www.linkedin.com/learning/certificates/0cb07c9366bf64f6de0777207c319b1f37fabf7ffb87db781d3661081eb3e64d">Getting Started as a C# Developer · LinkedIn Learning ↗</a>
+          </details>
+        </div>
+      </section>
+    </div>
+    <section id="contact">
+      <div class="wrap section">
+        <h2>Let’s work <em>together.</em></h2>
+        <div class="contact-actions pill">
+          <a href="mailto:naveenpanthangi29@gmail.com">naveenpanthangi29@gmail.com ↗</a>
+          <button id="copy-email" hidden aria-label="Copy email" title="Copy email"></button>
+          <span id="copy-status" role="status"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="#home" aria-label="Back to top">NP<span>.</span></a>
+    <a href="https://www.linkedin.com/in/naveen-panthangi-733437277/">LinkedIn ↗</a>
+    <a href="https://github.com/Naveen2906/">GitHub ↗</a>
+    <a href="#home">Back to top ↑</a>
   </footer>
-
-  <!-- Theme Toggle Script -->
-  <script>
-    const toggleBtn = document.getElementById('theme-toggle');
-    const body = document.body;
-
-    toggleBtn.addEventListener('click', () => {
-      const current = body.classList.contains('light') ? 'light' : 'dark';
-      const newTheme = current === 'light' ? 'dark' : 'light';
-      body.classList.remove(current);
-      body.classList.add(newTheme);
-      localStorage.setItem('theme', newTheme);
-    });
-  </script>
 </body>
 </html>
